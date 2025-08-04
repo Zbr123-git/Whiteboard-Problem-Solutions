@@ -1,0 +1,25 @@
+class Solution:
+    def isAnagram(self, s: str, t: str) -> bool:
+        sList = []
+        rList = []
+        for i in s:
+            sList.append(i)
+        for r in t:
+            rList.append(r)
+        sList.sort()
+        rList.sort()
+        if sList == rList:
+            return True
+        return False
+        
+
+def main():
+    first = "racecar"
+    second = "carrace"
+    tmp = Solution()
+    answer = tmp.isAnagram(first, second)
+    print(answer)
+
+
+if __name__ == "__main__":
+    main()
